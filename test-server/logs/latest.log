@@ -1,0 +1,114 @@
+[15set.2026 07:49:13.982] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.neoForgeVersion, 21.1.248, --fml.fmlVersion, 4.0.43, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430]
+[15set.2026 07:49:13.985] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Microsoft OpenJDK 64-Bit Server VM 21.0.12+8-LTS
+[15set.2026 07:49:13.988] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.12 by Microsoft; OS Windows 11 arch amd64 version 10.0
+[15set.2026 07:49:14.189] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[15set.2026 07:49:14.246] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/pichau/Desktop/outros/Minecraft/meusMods/relicsofrain_new_relics_fix/test-server/libraries/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar%2373!/ Service=ModLauncher Env=SERVER
+[15set.2026 07:49:14.524] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "server-1.21.1-20240808.144430-srg.jar" [locator: production server provider +net.neoforged:neoforge:21.1.248:server]
+[15set.2026 07:49:14.542] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.248-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[libraries\net\neoforged\neoforge\21.1.248\neoforge-21.1.248-universal.jar]], reader: mod manifest]
+[15set.2026 07:49:14.553] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "architectury-13.0.11-neoforge.jar" [locator: {mods folder locator at C:\Users\pichau\Desktop\outros\Minecraft\meusMods\relicsofrain_new_relics_fix\test-server\mods}, reader: mod manifest]
+[15set.2026 07:49:14.557] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "curios-neoforge-9.5.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\pichau\Desktop\outros\Minecraft\meusMods\relicsofrain_new_relics_fix\test-server\mods}, reader: mod manifest]
+[15set.2026 07:49:14.564] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "OctoLib-NEOFORGE-0.6.2+1.21.jar" [locator: {mods folder locator at C:\Users\pichau\Desktop\outros\Minecraft\meusMods\relicsofrain_new_relics_fix\test-server\mods}, reader: mod manifest]
+[15set.2026 07:49:14.570] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "relics-1.21.1-0.12.8.jar" [locator: {mods folder locator at C:\Users\pichau\Desktop\outros\Minecraft\meusMods\relicsofrain_new_relics_fix\test-server\mods}, reader: mod manifest]
+[15set.2026 07:49:14.575] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "relicsofrain-0.3.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\pichau\Desktop\outros\Minecraft\meusMods\relicsofrain_new_relics_fix\test-server\mods}, reader: mod manifest]
+[15set.2026 07:49:14.580] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "relicsofrain-new-relics-fix-1.0.2.jar" [locator: {mods folder locator at C:\Users\pichau\Desktop\outros\Minecraft\meusMods\relicsofrain_new_relics_fix\test-server\mods}, reader: mod manifest]
+[15set.2026 07:49:14.672] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection
+[15set.2026 07:49:14.672] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.3.jar" [parent: neoforge-21.1.248-universal.jar, locator: jarinjar, reader: mod manifest]
+[15set.2026 07:49:14.673] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.248.jar" [parent: neoforge-21.1.248-universal.jar, locator: jarinjar, reader: mod manifest]
+[15set.2026 07:49:14.673] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "snakeyaml-2.2.jar" [parent: OctoLib-NEOFORGE-0.6.2+1.21.jar, locator: jarinjar]
+[15set.2026 07:49:14.675] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Architectury 13.0.11 (architectury)
+		Curios API 9.5.1+1.21.1 (curios)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.248 (neoforge)
+		OctoLib 0.6.2 (octolib)
+		Relics 0.12.8 (relics)
+		Relics of Rain 0.3.1 (relicsofrain)
+		Relics of Rain new relics fix 1.0.2 (relicsofrain_new_relics_fix)
+[15set.2026 07:49:14.968] [main/INFO] [net.neoforged.fml.loading.FMLServiceProvider/CORE]: Loading coremod script-engine for [relicsofrain_new_relics_fix]
+[15set.2026 07:49:16.025] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[15set.2026 07:49:16.042] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments []
+[15set.2026 07:49:16.132] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[15set.2026 07:49:16.132] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.mixins.json could not be read. If this is a development environment you can ignore this message
+[15set.2026 07:49:16.134] [main/WARN] [mixin/]: Reference map 'relics.refmap.json' for relics.mixins.json could not be read. If this is a development environment you can ignore this message
+[15set.2026 07:49:16.140] [main/WARN] [mixin/]: Reference map 'relicsofrain.refmap.json' for relicsofrain.mixins.json could not be read. If this is a development environment you can ignore this message
+[15set.2026 07:49:16.404] [main/ERROR] [net.neoforged.fml.common.asm.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/gui/screens/Screen for invalid dist DEDICATED_SERVER
+[15set.2026 07:49:16.421] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/gui/screens/Screen (java.lang.RuntimeException: Attempted to load class net/minecraft/client/gui/screens/Screen for invalid dist DEDICATED_SERVER)
+[15set.2026 07:49:16.422] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.gui.screens.Screen was not found relics.mixins.json:ScreenMixin from mod relics
+[15set.2026 07:49:16.424] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/lithium/common/entity/movement/ChunkAwareBlockCollisionSweeper (java.lang.ClassNotFoundException: net.caffeinemc.mods.lithium.common.entity.movement.ChunkAwareBlockCollisionSweeper)
+[15set.2026 07:49:16.424] [main/WARN] [mixin/]: @Mixin target net.caffeinemc.mods.lithium.common.entity.movement.ChunkAwareBlockCollisionSweeper was not found relics.mixins.json:compat.lithium.ChunkAwareBlockCollisionSweeperMixin from mod relics
+[15set.2026 07:49:16.426] [main/WARN] [mixin/]: Error loading class: net/p3pp3rf1y/sophisticatedbackpacks/backpack/BackpackItem (java.lang.ClassNotFoundException: net.p3pp3rf1y.sophisticatedbackpacks.backpack.BackpackItem)
+[15set.2026 07:49:16.426] [main/WARN] [mixin/]: @Mixin target net.p3pp3rf1y.sophisticatedbackpacks.backpack.BackpackItem was not found relics.mixins.json:compat.sophisticatedbackpacks.BackpackItemMixin from mod relics
+[15set.2026 07:49:16.670] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 1.0 legacy Relics references in meow/binary/relicsofrain/item/AbstractRORItem
+[15set.2026 07:49:16.694] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/mixin/PlayerMixin
+[15set.2026 07:49:16.718] [main/WARN] [mixin/]: Error loading class: com/mojang/blaze3d/platform/InputConstants$Key (java.lang.ClassNotFoundException: com.mojang.blaze3d.platform.InputConstants$Key)
+[15set.2026 07:49:17.484] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[15set.2026 07:49:17.944] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/registry/ItemRegistry
+[15set.2026 07:49:17.959] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 57.0 legacy Relics references in meow/binary/relicsofrain/item/relic/KatanaTrinketItem
+[15set.2026 07:49:19.973] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/registry/RarityRegistry
+[15set.2026 07:49:21.918] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/RelicsOfRain
+[15set.2026 07:49:21.959] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.248, for MC 1.21.1
+[15set.2026 07:49:22.108] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/registry/ItemRegistry
+[15set.2026 07:49:22.141] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 111.0 legacy Relics references in meow/binary/relicsofrain/item/relic/BustlingFungusItem
+[15set.2026 07:49:22.143] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 1.0 legacy Relics references in meow/binary/relicsofrain/item/AbstractRORItem
+[15set.2026 07:49:22.159] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 93.0 legacy Relics references in meow/binary/relicsofrain/item/relic/SoldierSyringeItem
+[15set.2026 07:49:22.174] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 111.0 legacy Relics references in meow/binary/relicsofrain/item/relic/EnergyDrinkItem
+[15set.2026 07:49:22.258] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 98.0 legacy Relics references in meow/binary/relicsofrain/item/relic/CrowbarItem
+[15set.2026 07:49:22.368] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 158.0 legacy Relics references in meow/binary/relicsofrain/item/relic/UkuleleItem
+[15set.2026 07:49:22.399] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/api/effect/OnHitEffect
+[15set.2026 07:49:22.405] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/api/IProcCoefficient
+[15set.2026 07:49:22.541] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 6.0 legacy Relics references in meow/binary/relicsofrain/entity/projectile/LightningArc
+[15set.2026 07:49:22.589] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 85.0 legacy Relics references in meow/binary/relicsofrain/item/relic/WaxQuailItem
+[15set.2026 07:49:22.886] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 136.0 legacy Relics references in meow/binary/relicsofrain/item/relic/FrostRelicItem
+[15set.2026 07:49:22.897] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/api/effect/OnKillEffect
+[15set.2026 07:49:22.929] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/api/ItemDamageSource
+[15set.2026 07:49:22.932] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 57.0 legacy Relics references in meow/binary/relicsofrain/item/relic/KatanaTrinketItem
+[15set.2026 07:49:22.937] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 116.0 legacy Relics references in meow/binary/relicsofrain/item/relic/PlatinumHorseshoeItem
+[15set.2026 07:49:22.940] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 54.0 legacy Relics references in meow/binary/relicsofrain/item/relic/BrokenMirrorItem
+[15set.2026 07:49:22.953] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 92.0 legacy Relics references in meow/binary/relicsofrain/item/relic/UnlabeledSyringeItem
+[15set.2026 07:49:22.962] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 71.0 legacy Relics references in meow/binary/relicsofrain/item/relic/IrradiantPearlItem
+[15set.2026 07:49:22.967] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/registry/EntityRegistry
+[15set.2026 07:49:22.970] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/registry/DataComponentRegistry
+[15set.2026 07:49:22.972] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/registry/PacketRegistry
+[15set.2026 07:49:22.988] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 1.0 legacy Relics references in meow/binary/relicsofrain/item/relic/BrokenMirrorItem$ServerEvents
+[15set.2026 07:49:23.475] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/event/handler/OnHitEffectEventHandler
+[15set.2026 07:49:23.481] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/event/handler/OnHitEffectEventHandler$Listener
+[15set.2026 07:49:23.484] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/event/handler/OnKillEffectEventHandler
+[15set.2026 07:49:23.490] [modloading-worker-0/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/event/handler/OnKillEffectEventHandler$Listener
+[15set.2026 07:49:23.583] [modloading-sync-worker/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/network/FrostRelicUpdatePacket
+[15set.2026 07:49:23.586] [modloading-sync-worker/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/network/BustlingFungusUpdatePacket
+[15set.2026 07:49:23.618] [main/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[15set.2026 07:49:23.737] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/pichau/Desktop/outros/Minecraft/meusMods/relicsofrain_new_relics_fix/test-server/libraries/net/minecraft/server/1.21.1-20240808.144430/server-1.21.1-20240808.144430-srg.jar%23123!/assets/.mcassetsroot' uses unexpected schema
+[15set.2026 07:49:23.738] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/pichau/Desktop/outros/Minecraft/meusMods/relicsofrain_new_relics_fix/test-server/libraries/net/minecraft/server/1.21.1-20240808.144430/server-1.21.1-20240808.144430-srg.jar%23123!/data/.mcassetsroot' uses unexpected schema
+[15set.2026 07:49:24.956] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 1295 recipes
+[15set.2026 07:49:25.193] [main/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1399 advancements
+[15set.2026 07:49:25.199] [main/INFO] [Curios API/]: Loaded 11 curio slots
+[15set.2026 07:49:25.200] [main/INFO] [Curios API/]: Loaded 1 curio entities
+[15set.2026 07:49:25.908] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting minecraft server version 1.21.1
+[15set.2026 07:49:25.911] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Loading properties
+[15set.2026 07:49:25.911] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Default game type: SURVIVAL
+[15set.2026 07:49:25.911] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[15set.2026 07:49:25.954] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on *:25565
+[15set.2026 07:49:26.028] [Server thread/INFO] [net.minecraft.server.network.ServerConnectionListener/]: Using default channel type
+[15set.2026 07:49:26.104] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Preparing level "world"
+[15set.2026 07:49:26.754] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[15set.2026 07:49:27.071] [Worker-Main-19/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[15set.2026 07:49:27.185] [Server thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 430 ms
+[15set.2026 07:49:27.185] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (1.120s)! For help, type "help"
+[15set.2026 07:49:27.228] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[15set.2026 08:05:23.632] [User Authenticator #1/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: UUID of player _gasharaujo_ is 2d48c842-a4a7-4df2-ade5-7c2d473fd84b
+[15set.2026 08:05:23.791] [Server thread/INFO] [net.minecraft.server.network.ServerConfigurationPacketListenerImpl/]: com.mojang.authlib.GameProfile@5e0f7cb7[id=2d48c842-a4a7-4df2-ade5-7c2d473fd84b,name=_gasharaujo_,properties={textures=[Property[name=textures, value=ewogICJ0aW1lc3RhbXAiIDogMTc4OTQ3MDMyNzQ0NSwKICAicHJvZmlsZUlkIiA6ICIyZDQ4Yzg0MmE0YTc0ZGYyYWRlNTdjMmQ0NzNmZDg0YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJfZ2FzaGFyYXVqb18iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDIyZjE0NjA2MTdkYTVkYjY1MjcxMzdiM2E3ZjAyOWMxMmI4NTc3ZGIzMDkzMjMwMTAyNTdkY2JiN2YyNjNiNSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzI4ZGU0YTgxNjg4YWQxOGI0OWU3MzVhMjczZTA4NmMxOGYxZTM5NjY5NTYxMjNjY2I1NzQwMzRjMDZmNWQzMzYiCiAgICB9CiAgfQp9, signature=BpNjYIQxu3tsSeVwWZZ2kzCpaX82WB75PpM2UtXRFN9ULaMgbWBlQCrrdHFTjIg9ggrCT2EMPheFzB/mzy+tsIIdfKBdDYBNOGBGiJGnlBiw38HrAnu3T/eMKsz0qjqaWDtk0YvxVJWMgyvh9XnpEBtGXHvBl0EJkGeSvfoOJpZUIt3kEusVBkt6S2ivbm1cJdUq2j2pN1S/l2lJo6L5bnJTsHJZrqHkGZ6o1blR7KMD7ggBRFerEjUhBLKHGU3B+jzmcIaSsHODFXWTDYjQs0+J5BevhDhy54lhNMtEBxMmn6pwZ1ltgxmt6cgCCujCnb3PGv8gOwIS5nnlrkvcQv2H3C9ycZwAhtsR5/O9IhHoZ6JQOvWNxW3h5mh7UqWfsi7t53wr8O8P40363fkhVQbyzzb+e9yT2XvGvVq+jMGDL3KviKJ2mnmt1VY5gou7VE/itoqRJTdpktmF6Vo4YQfTqoZ4D8PYgbeOyGdps/pJ1JxiR3ToYRON0ox+IUjEB9gpUBEO3nO6YjfjJg08kbpeVLOCn75Pdxx3kcXhaxTiLHWi0f+AjB9ofpn+Jk9V6I617k6CVIMGnllKWsjLXvV1MgJxWo6DxJOiEwEyiE09IDRNiti2b8XBrhUQkHh6D+B+KaaFKfOzoKrNdM4lojr/YuDlFhg3vtJqW3FLSyA=]]}] lost connection: Incompatible client! Please use NeoForge 21.1.248
+[15set.2026 08:05:23.796] [Server thread/WARN] [net.minecraft.network.Connection/]: handleDisconnection() called twice
+[15set.2026 08:15:35.295] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping the server
+[15set.2026 08:15:35.338] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[15set.2026 08:15:35.338] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[15set.2026 08:15:35.339] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[15set.2026 08:15:35.388] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[15set.2026 08:15:35.436] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[15set.2026 08:15:35.444] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[15set.2026 08:15:35.455] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[15set.2026 08:15:35.455] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[15set.2026 08:15:35.455] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[15set.2026 08:15:35.455] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved

@@ -1,0 +1,104 @@
+[15set.2026 07:38:14.659] [main/DEBUG] [net.neoforged.coremod.CoreModScriptingEngine/COREMOD]: Loading CoreMod from C:\Users\pichau\Desktop\outros\Minecraft\meusMods\relicsofrain_new_relics_fix\build\libs\relicsofrain-new-relics-fix-1.0.2.jar!/coremods/legacy_relics_api.js
+[15set.2026 07:38:14.811] [main/DEBUG] [net.neoforged.coremod.CoreModScriptingEngine/COREMOD]: CoreMod loaded successfully
+[15set.2026 07:38:14.833] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/RelicsOfRain$ClientModEvents
+[15set.2026 07:38:14.984] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/RelicsOfRain$ClientModEvents
+[15set.2026 07:38:14.986] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/RelicsOfRain
+[15set.2026 07:38:14.999] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/RelicsOfRain
+[15set.2026 07:38:14.999] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/api/IProcCoefficient
+[15set.2026 07:38:15.001] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/api/IProcCoefficient
+[15set.2026 07:38:15.002] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/api/ItemDamageSource
+[15set.2026 07:38:15.016] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/api/ItemDamageSource
+[15set.2026 07:38:15.017] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/api/effect/OnHitEffect
+[15set.2026 07:38:15.019] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/api/effect/OnHitEffect
+[15set.2026 07:38:15.021] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/api/effect/OnKillEffect
+[15set.2026 07:38:15.025] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/api/effect/OnKillEffect
+[15set.2026 07:38:15.025] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/client/model/ShroomModel
+[15set.2026 07:38:15.031] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/client/model/ShroomModel
+[15set.2026 07:38:15.031] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/client/trail/LightningTrail
+[15set.2026 07:38:15.034] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/client/trail/LightningTrail
+[15set.2026 07:38:15.035] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/entity/projectile/LightningArc
+[15set.2026 07:38:15.052] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 6.0 legacy Relics references in meow/binary/relicsofrain/entity/projectile/LightningArc
+[15set.2026 07:38:15.053] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/entity/MimicCoreEntity
+[15set.2026 07:38:15.062] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/entity/MimicCoreEntity
+[15set.2026 07:38:15.064] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/event/handler/OnHitEffectEventHandler$Listener
+[15set.2026 07:38:15.071] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/event/handler/OnHitEffectEventHandler$Listener
+[15set.2026 07:38:15.072] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/event/handler/OnHitEffectEventHandler
+[15set.2026 07:38:15.075] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/event/handler/OnHitEffectEventHandler
+[15set.2026 07:38:15.076] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/event/handler/OnKillEffectEventHandler$Listener
+[15set.2026 07:38:15.080] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/event/handler/OnKillEffectEventHandler$Listener
+[15set.2026 07:38:15.081] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/event/handler/OnKillEffectEventHandler
+[15set.2026 07:38:15.083] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/event/handler/OnKillEffectEventHandler
+[15set.2026 07:38:15.083] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/item/AbstractRORItem
+[15set.2026 07:38:15.087] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 1.0 legacy Relics references in meow/binary/relicsofrain/item/AbstractRORItem
+[15set.2026 07:38:15.088] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/item/relic/BrokenMirrorItem$ServerEvents
+[15set.2026 07:38:15.103] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 1.0 legacy Relics references in meow/binary/relicsofrain/item/relic/BrokenMirrorItem$ServerEvents
+[15set.2026 07:38:15.106] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/item/relic/BrokenMirrorItem
+[15set.2026 07:38:15.116] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 54.0 legacy Relics references in meow/binary/relicsofrain/item/relic/BrokenMirrorItem
+[15set.2026 07:38:15.118] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/item/relic/BustlingFungusItem$ClientEvents
+[15set.2026 07:38:15.123] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 1.0 legacy Relics references in meow/binary/relicsofrain/item/relic/BustlingFungusItem$ClientEvents
+[15set.2026 07:38:15.124] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/item/relic/BustlingFungusItem
+[15set.2026 07:38:15.145] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 111.0 legacy Relics references in meow/binary/relicsofrain/item/relic/BustlingFungusItem
+[15set.2026 07:38:15.146] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/item/relic/CrowbarItem
+[15set.2026 07:38:15.160] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 98.0 legacy Relics references in meow/binary/relicsofrain/item/relic/CrowbarItem
+[15set.2026 07:38:15.162] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/item/relic/EnergyDrinkItem
+[15set.2026 07:38:15.169] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 111.0 legacy Relics references in meow/binary/relicsofrain/item/relic/EnergyDrinkItem
+[15set.2026 07:38:15.171] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/item/relic/FrostRelicItem$ClientEvents
+[15set.2026 07:38:15.176] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 3.0 legacy Relics references in meow/binary/relicsofrain/item/relic/FrostRelicItem$ClientEvents
+[15set.2026 07:38:15.177] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/item/relic/FrostRelicItem
+[15set.2026 07:38:15.201] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 136.0 legacy Relics references in meow/binary/relicsofrain/item/relic/FrostRelicItem
+[15set.2026 07:38:15.203] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/item/relic/IrradiantPearlItem
+[15set.2026 07:38:15.216] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 71.0 legacy Relics references in meow/binary/relicsofrain/item/relic/IrradiantPearlItem
+[15set.2026 07:38:15.217] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/item/relic/KatanaTrinketItem
+[15set.2026 07:38:15.219] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 57.0 legacy Relics references in meow/binary/relicsofrain/item/relic/KatanaTrinketItem
+[15set.2026 07:38:15.219] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/item/relic/MimicCoreItem
+[15set.2026 07:38:15.224] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 41.0 legacy Relics references in meow/binary/relicsofrain/item/relic/MimicCoreItem
+[15set.2026 07:38:15.224] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/item/relic/PlatinumHorseshoeItem
+[15set.2026 07:38:15.234] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 116.0 legacy Relics references in meow/binary/relicsofrain/item/relic/PlatinumHorseshoeItem
+[15set.2026 07:38:15.235] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/item/relic/SoldierSyringeItem
+[15set.2026 07:38:15.245] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 93.0 legacy Relics references in meow/binary/relicsofrain/item/relic/SoldierSyringeItem
+[15set.2026 07:38:15.246] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/item/relic/UkuleleItem
+[15set.2026 07:38:15.261] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 158.0 legacy Relics references in meow/binary/relicsofrain/item/relic/UkuleleItem
+[15set.2026 07:38:15.263] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/item/relic/UnlabeledSyringeItem$ClientEvents
+[15set.2026 07:38:15.267] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 2.0 legacy Relics references in meow/binary/relicsofrain/item/relic/UnlabeledSyringeItem$ClientEvents
+[15set.2026 07:38:15.268] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/item/relic/UnlabeledSyringeItem
+[15set.2026 07:38:15.281] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 92.0 legacy Relics references in meow/binary/relicsofrain/item/relic/UnlabeledSyringeItem
+[15set.2026 07:38:15.281] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/item/relic/WaxQuailItem
+[15set.2026 07:38:15.286] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 85.0 legacy Relics references in meow/binary/relicsofrain/item/relic/WaxQuailItem
+[15set.2026 07:38:15.287] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/mixin/InputMixin
+[15set.2026 07:38:15.290] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/mixin/InputMixin
+[15set.2026 07:38:15.291] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/mixin/ItemRendererMixin
+[15set.2026 07:38:15.292] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/mixin/ItemRendererMixin
+[15set.2026 07:38:15.292] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/mixin/LivingEntityMixin
+[15set.2026 07:38:15.293] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/mixin/LivingEntityMixin
+[15set.2026 07:38:15.293] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/mixin/LocalPlayerMixin
+[15set.2026 07:38:15.294] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/mixin/LocalPlayerMixin
+[15set.2026 07:38:15.294] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/mixin/MinecraftMixin
+[15set.2026 07:38:15.295] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/mixin/MinecraftMixin
+[15set.2026 07:38:15.295] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/mixin/PlayerMixin
+[15set.2026 07:38:15.296] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/mixin/PlayerMixin
+[15set.2026 07:38:15.297] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/network/BustlingFungusUpdatePacket
+[15set.2026 07:38:15.298] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/network/BustlingFungusUpdatePacket
+[15set.2026 07:38:15.300] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/network/FrostRelicUpdatePacket
+[15set.2026 07:38:15.301] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/network/FrostRelicUpdatePacket
+[15set.2026 07:38:15.302] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/registry/CodecRegistry
+[15set.2026 07:38:15.303] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/registry/CodecRegistry
+[15set.2026 07:38:15.303] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/registry/DamageTypeRegistry
+[15set.2026 07:38:15.303] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/registry/DamageTypeRegistry
+[15set.2026 07:38:15.304] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/registry/DataComponentRegistry
+[15set.2026 07:38:15.306] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/registry/DataComponentRegistry
+[15set.2026 07:38:15.307] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/registry/EntityRegistry
+[15set.2026 07:38:15.308] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/registry/EntityRegistry
+[15set.2026 07:38:15.308] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/registry/ItemRegistry
+[15set.2026 07:38:15.311] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/registry/ItemRegistry
+[15set.2026 07:38:15.313] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/registry/KeyMappingRegistry
+[15set.2026 07:38:15.313] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/registry/KeyMappingRegistry
+[15set.2026 07:38:15.314] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/registry/PacketRegistry
+[15set.2026 07:38:15.315] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/registry/PacketRegistry
+[15set.2026 07:38:15.315] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/registry/RarityRegistry
+[15set.2026 07:38:15.317] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/registry/RarityRegistry
+[15set.2026 07:38:15.318] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/util/DungeonFinder
+[15set.2026 07:38:15.318] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/util/DungeonFinder
+[15set.2026 07:38:15.319] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/util/RenderData
+[15set.2026 07:38:15.324] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/util/RenderData
+[15set.2026 07:38:15.325] [main/DEBUG] [net.neoforged.coremod.transformer.CoreModBaseTransformer/COREMOD]: Transforming meow/binary/relicsofrain/util/RenderUtils
+[15set.2026 07:38:15.330] [main/INFO] [net.neoforged.coremod.CoreMod.relicsofrain_new_relics_fix/COREMODLOG]: Remapped 0 legacy Relics references in meow/binary/relicsofrain/util/RenderUtils

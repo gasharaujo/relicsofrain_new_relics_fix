@@ -1,0 +1,59 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="relicsofrain_new_relics_fix"
+version="1.0.2"
+displayName="Relics of Rain new relics fix"
+authors="Gasharaujo"
+description='''
+Compatibility bridge for Relics of Rain 0.3.1 and Relics 0.12.8.
+Rewrites the removed Relics 0.10 API, translates legacy relic definitions,
+and restores runtime, Curios, renderer, research, effect, and network behavior.
+'''
+
+[[mixins]]
+config="relicsofrain_new_relics_fix.mixins.json"
+
+[[dependencies.relicsofrain_new_relics_fix]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.93,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.relicsofrain_new_relics_fix]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.relicsofrain_new_relics_fix]]
+modId="relics"
+type="required"
+versionRange="[0.12.8,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.relicsofrain_new_relics_fix]]
+modId="relicsofrain"
+type="required"
+versionRange="[0.3.1,)"
+ordering="BEFORE"
+side="BOTH"
+
+[[dependencies.relicsofrain_new_relics_fix]]
+modId="curios"
+type="required"
+versionRange="[9.5.1,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.relicsofrain_new_relics_fix]]
+modId="octolib"
+type="required"
+versionRange="[0.6,)"
+ordering="AFTER"
+side="BOTH"

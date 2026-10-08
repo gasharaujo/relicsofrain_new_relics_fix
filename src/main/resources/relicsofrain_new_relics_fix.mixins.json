@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "dev.gasharaujo.relicsofrainfix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "RelicItemCompatMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
