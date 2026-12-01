@@ -1,5 +1,7 @@
 # Relics of Rain new relics fix
 
+Version 1.1.0 verifies the bridge with Relics 0.12.13 and OctoLib 0.6.3.3.
+
 Compatibility Mixin/coremod for Minecraft 1.21.1 / NeoForge. It migrates the
 Relics 0.10 API references in Relics of Rain 0.3.1 to Relics 0.12.8 without
 modifying the original add-on JAR.
