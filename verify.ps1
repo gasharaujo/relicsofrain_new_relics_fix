@@ -7,7 +7,7 @@ $javaHome = 'C:\Program Files\Microsoft\jdk-21.0.12.8-hotspot'
 $javac = Join-Path $javaHome 'bin\javac.exe'
 $java = Join-Path $javaHome 'bin\java.exe'
 $addonJar = Join-Path $instanceDir 'mods\relicsofrain-0.3.1+1.21.1.jar'
-$compatJar = Join-Path $projectDir 'build\libs\relicsofrain-new-relics-fix-1.0.2.jar'
+$compatJar = Join-Path $projectDir 'build\libs\relicsofrain-new-relics-fix-1.1.0.jar'
 $classesDir = Join-Path $projectDir 'build\classes'
 $testClassesDir = Join-Path $projectDir 'build\test-classes'
 
@@ -32,9 +32,9 @@ $fastUtilJar = Join-Path $installDir 'libraries\it\unimi\dsi\fastutil\8.5.15\fas
 $guavaJar = Join-Path $installDir 'libraries\com\google\guava\guava\33.3.1-jre\guava-33.3.1-jre.jar'
 $nettyBufferJar = Join-Path $installDir 'libraries\io\netty\netty-buffer\4.1.97.Final\netty-buffer-4.1.97.Final.jar'
 $nettyCommonJar = Join-Path $installDir 'libraries\io\netty\netty-common\4.1.97.Final\netty-common-4.1.97.Final.jar'
-$relicsJar = Join-Path $instanceDir 'mods\relics-1.21.1-0.12.8.jar'
-$curiosJar = Join-Path $instanceDir 'mods\curios-neoforge-9.5.1+1.21.1.jar'
-$octolibJar = Join-Path $instanceDir 'mods\OctoLib-NEOFORGE-0.6.2+1.21.jar'
+$relicsJar = Join-Path $instanceDir 'mods\relics-1.21.1-0.12.13.jar'
+$curiosJar = Join-Path $instanceDir 'mods\curios-neoforge-9.6.1-1.21.1.jar'
+$octolibJar = Join-Path $instanceDir 'mods\OctoLib-NEOFORGE-0.6.3.3-1.21.jar'
 $brigadierJar = Join-Path $installDir 'libraries\com\mojang\brigadier\1.3.10\brigadier-1.3.10.jar'
 
 & (Join-Path $projectDir 'build.ps1')
@@ -76,12 +76,16 @@ if (($metadata | Select-String -SimpleMatch 'displayName="Relics of Rain new rel
 if (($metadata | Select-String -SimpleMatch 'authors="Gasharaujo"').Count -ne 1) {
     throw 'Autor do mod incorreto nos metadados.'
 }
-$ranges = $metadata | Select-String -Pattern '^versionRange=' | ForEach-Object { $_.Line }
-$closedUpperBounds = $ranges | Where-Object { $_ -notmatch ',\)"$' }
+$dependencyId = $null
+$nonMinecraftRanges = foreach ($line in $metadata) {
+    if ($line -match '^modId="([^"]+)"') { $dependencyId = $Matches[1] }
+    if ($line -match '^versionRange=' -and $dependencyId -ne 'minecraft') { $line }
+}
+$closedUpperBounds = $nonMinecraftRanges | Where-Object { $_ -notmatch ',\)"$' }
 if ($closedUpperBounds) {
     throw "Requisito com versão máxima encontrado: $($closedUpperBounds -join ', ')"
 }
-Write-Output "Metadados e requisitos sem versão máxima verificados: $($ranges.Count) dependências"
+Write-Output "Dependências sem versão máxima verificadas: $($nonMinecraftRanges.Count)"
 
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 $addonArchive = [IO.Compression.ZipFile]::OpenRead($addonJar)

@@ -25,9 +25,9 @@ $dataFixerJar = Join-Path $installDir 'libraries\com\mojang\datafixerupper\8.0.1
 $guavaJar = Join-Path $installDir 'libraries\com\google\guava\guava\33.3.1-jre\guava-33.3.1-jre.jar'
 $nettyBufferJar = Join-Path $installDir 'libraries\io\netty\netty-buffer\4.1.97.Final\netty-buffer-4.1.97.Final.jar'
 $nettyCommonJar = Join-Path $installDir 'libraries\io\netty\netty-common\4.1.97.Final\netty-common-4.1.97.Final.jar'
-$relicsJar = Join-Path $instanceDir 'mods\relics-1.21.1-0.12.8.jar'
+$relicsJar = Join-Path $instanceDir 'mods\relics-1.21.1-0.12.13.jar'
 $addonJar = Join-Path $instanceDir 'mods\relicsofrain-0.3.1+1.21.1.jar'
-$curiosJar = Join-Path $instanceDir 'mods\curios-neoforge-9.5.1+1.21.1.jar'
+$curiosJar = Join-Path $instanceDir 'mods\curios-neoforge-9.6.1-1.21.1.jar'
 
 $requiredFiles = @(
     $javac, $jarTool, $minecraftJar, $mixinJar, $fmlLoaderJar, $eventBusJar, $mergeToolApiJar,
@@ -40,7 +40,7 @@ foreach ($requiredFile in $requiredFiles) {
     }
 }
 
-$version = '1.0.2'
+$version = '1.1.0'
 $jarName = "relicsofrain-new-relics-fix-$version.jar"
 $buildDir = Join-Path $projectDir 'build'
 $classesDir = Join-Path $buildDir 'classes'
